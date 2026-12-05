@@ -1,517 +1,4 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PawFly — 姜亭汀</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root {
-  --green-deep: #1a3a2a;
-  --green-dark: #2d5a3f;
-  --green-mid: #3d8b5e;
-  --green-light: #52b788;
-  --green-glow: #74e8a8;
-  --green-pale: #b7e4c7;
-  --blue-deep: #0d1b2a;
-  --blue-dark: #1b2d4f;
-  --blue-mid: #2a5d8f;
-  --blue-light: #4da8da;
-  --blue-glow: #7dd3fc;
-  --blue-pale: #a8dadc;
-  --bg-primary: #0a1a12;
-  --bg-card: rgba(20, 45, 30, 0.6);
-  --bg-glass: rgba(255, 255, 255, 0.04);
-  --text-primary: #e8f5ee;
-  --text-secondary: #9bbfaa;
-  --text-muted: #5a7f6a;
-  --accent: #52b788;
-  --accent-blue: #4da8da;
-  --border: rgba(82, 183, 136, 0.15);
-  --font-display: 'Playfair Display', 'Noto Serif SC', serif;
-  --font-body: 'DM Sans', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
-}
-
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: var(--font-body);
-  background: var(--bg-primary);
-  color: var(--text-primary);
-  line-height: 1.7;
-  min-height: 100vh;
-}
-
-/* ===== Back Navigation ===== */
-.back-nav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  padding: 1.2rem 3rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: rgba(10, 26, 18, 0.85);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
-  animation: backNavIn 0.5s ease-out;
-}
-
-@keyframes backNavIn {
-  from { opacity: 0; transform: translateY(-12px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.back-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  color: var(--text-secondary);
-  text-decoration: none;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  letter-spacing: 0.04em;
-  transition: color 0.3s, transform 0.25s ease;
-}
-
-.back-link:hover {
-  color: var(--green-light);
-}
-
-.back-link:hover svg {
-  transform: translateX(-3px);
-}
-
-.back-link svg {
-  width: 18px;
-  height: 18px;
-  transition: transform 0.25s ease;
-}
-
-.back-nav-logo {
-  font-family: var(--font-display);
-  font-size: 1.1rem;
-  color: var(--text-primary);
-  text-decoration: none;
-}
-
-.back-nav-logo span {
-  color: var(--green-light);
-}
-
-/* ===== Project switcher (jump to other projects) ===== */
-.project-switcher {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-}
-
-.project-switcher-label {
-  color: var(--text-muted);
-  margin-right: 0.5rem;
-  letter-spacing: 0.05em;
-}
-
-.project-switcher a {
-  padding: 0.35rem 0.65rem;
-  border-radius: 8px;
-  color: var(--text-muted);
-  text-decoration: none;
-  transition: color 0.25s, background 0.25s;
-}
-
-.project-switcher a:hover {
-  color: var(--green-light);
-  background: rgba(82, 183, 136, 0.1);
-}
-
-.project-switcher a.active {
-  color: var(--green-light);
-  background: rgba(82, 183, 136, 0.15);
-  cursor: default;
-  pointer-events: none;
-}
-
-/* ===== Project Hero ===== */
-.project-hero {
-  padding: 8rem 3rem 4rem;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-.project-hero-label {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--green-light);
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  margin-bottom: 1.5rem;
-}
-
-.project-hero h1 {
-  font-family: var(--font-display);
-  font-size: clamp(2.2rem, 5vw, 3.5rem);
-  line-height: 1.2;
-  margin-bottom: 0.8rem;
-  background: linear-gradient(135deg, var(--text-primary), var(--green-pale));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.project-hero-en {
-  font-size: 1.1rem;
-  color: var(--text-muted);
-  font-style: italic;
-  margin-bottom: 2rem;
-}
-
-.project-hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  margin-bottom: 2rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.project-meta-item {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-}
-
-.project-meta-label {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-.project-meta-value {
-  font-size: 0.95rem;
-  color: var(--text-secondary);
-}
-
-.project-hero-desc {
-  font-size: 1.1rem;
-  color: var(--text-secondary);
-  max-width: 700px;
-  line-height: 1.8;
-  margin-bottom: 2rem;
-}
-
-.detail-tech-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-}
-
-.detail-tech-tag {
-  padding: 0.35rem 1rem;
-  border-radius: 20px;
-  font-size: 0.8rem;
-  font-family: var(--font-mono);
-  background: rgba(82, 183, 136, 0.1);
-  color: var(--green-light);
-  border: 1px solid rgba(82, 183, 136, 0.2);
-}
-
-/* ===== Content Area ===== */
-.project-content {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 3rem 6rem;
-}
-
-/* Section block */
-.content-section {
-  margin-bottom: 4rem;
-}
-
-.content-section-label {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--green-light);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 1rem;
-}
-
-.content-section h2 {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
-  margin-bottom: 1.5rem;
-  color: var(--text-primary);
-}
-
-.content-section p {
-  color: var(--text-secondary);
-  font-size: 1rem;
-  line-height: 1.8;
-  margin-bottom: 1rem;
-  max-width: 750px;
-}
-
-/* Image gallery grid */
-.image-gallery {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
-  margin-top: 1.5rem;
-}
-
-.image-gallery.grid-2 {
-  grid-template-columns: 1fr 1fr;
-}
-
-.gallery-item {
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.gallery-item:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 40px rgba(82, 183, 136, 0.08);
-}
-
-.gallery-item img {
-  width: 100%;
-  display: block;
-}
-
-.gallery-item-caption {
-  padding: 1rem 1.2rem;
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  border-top: 1px solid var(--border);
-}
-
-/* Placeholder for images not yet uploaded */
-.image-placeholder {
-  width: 100%;
-  height: 300px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  background: linear-gradient(135deg, rgba(20, 45, 30, 0.4), rgba(13, 27, 42, 0.4));
-  border: 2px dashed var(--border);
-  border-radius: 16px;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-}
-
-.image-placeholder svg {
-  width: 48px;
-  height: 48px;
-  opacity: 0.3;
-}
-
-/* Key highlights / features list */
-.feature-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.2rem;
-  margin-top: 1.5rem;
-}
-
-.feature-card {
-  padding: 1.5rem;
-  border-radius: 16px;
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  transition: border-color 0.3s;
-}
-
-.feature-card:hover {
-  border-color: var(--green-mid);
-}
-
-.feature-card-icon {
-  font-size: 1.5rem;
-  margin-bottom: 0.8rem;
-}
-
-.feature-card h4 {
-  font-size: 1rem;
-  margin-bottom: 0.5rem;
-  color: var(--text-primary);
-}
-
-.feature-card p {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  line-height: 1.6;
-}
-
-/* ===== Footer ===== */
-.project-footer {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 3rem;
-  border-top: 1px solid var(--border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.footer-nav {
-  display: flex;
-  gap: 2rem;
-}
-
-.footer-nav a {
-  color: var(--text-muted);
-  text-decoration: none;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  transition: color 0.3s;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.footer-nav a:hover {
-  color: var(--green-light);
-}
-
-.footer-nav a svg {
-  width: 16px;
-  height: 16px;
-}
-
-/* ===== Responsive ===== */
-@media (max-width: 768px) {
-  .back-nav { padding: 1rem 1.5rem; flex-wrap: wrap; gap: 0.75rem; }
-  .project-switcher { order: 3; width: 100%; justify-content: center; flex-wrap: wrap; }
-  .project-switcher-label { display: none; }
-  .project-hero { padding: 6rem 1.5rem 3rem; }
-  .project-content { padding: 0 1.5rem 4rem; }
-  .project-hero h1 { font-size: 2rem; }
-  .project-hero-meta { flex-direction: column; gap: 1rem; }
-  .feature-list { grid-template-columns: 1fr; }
-  .image-gallery.grid-2 { grid-template-columns: 1fr; }
-  .project-footer { flex-direction: column; gap: 1.5rem; padding: 2rem 1.5rem; }
-}
-
-/* ===== Scroll reveal animation ===== */
-.reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
-}
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* 项目概述：可滚动文字区 */
-.overview-scroll {
-  max-height: 50vh; overflow-y: auto; overflow-x: hidden;
-  padding-right: 0.5rem; margin-top: 1rem; margin-bottom: 1.5rem; scroll-behavior: smooth;
-}
-.overview-scroll::-webkit-scrollbar { width: 6px; }
-.overview-scroll::-webkit-scrollbar-track { background: var(--bg-glass); border-radius: 3px; }
-.overview-scroll::-webkit-scrollbar-thumb { background: var(--green-dark); border-radius: 3px; }
-.overview-scroll::-webkit-scrollbar-thumb:hover { background: var(--green-mid); }
-.overview-scroll p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.9; margin-bottom: 1.2rem; max-width: 780px; text-align: justify; }
-.overview-scroll p strong { color: var(--green-pale); font-weight: 500; }
-
-/* 核心亮点：可滚动卡片列表 */
-.highlights-scroll {
-  max-height: 75vh; overflow-y: auto; overflow-x: hidden;
-  padding-right: 0.5rem; margin-top: 1.5rem; scroll-behavior: smooth;
-}
-.highlights-scroll::-webkit-scrollbar { width: 6px; }
-.highlights-scroll::-webkit-scrollbar-track { background: var(--bg-glass); border-radius: 3px; }
-.highlights-scroll::-webkit-scrollbar-thumb { background: var(--green-dark); border-radius: 3px; }
-.highlights-scroll::-webkit-scrollbar-thumb:hover { background: var(--green-mid); }
-
-/* 设计展示：可滚动图片区 */
-.design-gallery-scroll {
-  max-height: 72vh; overflow-y: auto; overflow-x: hidden;
-  padding-right: 0.5rem; margin-top: 1.5rem; scroll-behavior: smooth;
-}
-.design-gallery-scroll::-webkit-scrollbar { width: 6px; }
-.design-gallery-scroll::-webkit-scrollbar-track { background: var(--bg-glass); border-radius: 3px; }
-.design-gallery-scroll::-webkit-scrollbar-thumb { background: var(--green-dark); border-radius: 3px; }
-.design-gallery-scroll::-webkit-scrollbar-thumb:hover { background: var(--green-mid); }
-
-/* 滚动提示 */
-.scroll-hint {
-  display: flex; align-items: center; gap: 0.5rem;
-  font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);
-  margin-top: 0.8rem; opacity: 0.7; animation: hintPulse 2s ease-in-out infinite;
-}
-.scroll-hint svg { width: 14px; height: 14px; }
-@keyframes hintPulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
-
-/* 亮点卡片 */
-.highlight-card {
-  padding: 2rem 2rem 2rem 2.5rem; border-radius: 18px;
-  background: var(--bg-card); border: 1px solid var(--border);
-  margin-bottom: 1.2rem; position: relative;
-  transition: border-color 0.35s, box-shadow 0.35s, transform 0.35s;
-}
-.highlight-card:last-child { margin-bottom: 0; }
-.highlight-card:hover { border-color: var(--green-mid); box-shadow: 0 6px 36px rgba(82, 183, 136, 0.08); transform: translateX(4px); }
-.highlight-card::before { content: ''; position: absolute; left: 0; top: 1.5rem; bottom: 1.5rem; width: 3px; border-radius: 2px; background: linear-gradient(180deg, var(--green-light), var(--blue-light)); opacity: 0.5; transition: opacity 0.3s; }
-.highlight-card:hover::before { opacity: 1; }
-.highlight-header { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; }
-.highlight-num { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 10px; background: linear-gradient(135deg, rgba(82, 183, 136, 0.15), rgba(77, 168, 218, 0.1)); font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; color: var(--green-light); flex-shrink: 0; }
-.highlight-title { font-family: var(--font-display); font-size: 1.15rem; color: var(--text-primary); line-height: 1.4; }
-.highlight-body { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.85; }
-.highlight-body strong { color: var(--green-pale); font-weight: 500; }
-.highlight-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1rem; }
-.highlight-tag { padding: 0.2rem 0.7rem; border-radius: 6px; font-size: 0.72rem; font-family: var(--font-mono); background: rgba(82, 183, 136, 0.08); color: var(--green-light); border: 1px solid rgba(82, 183, 136, 0.12); letter-spacing: 0.03em; }
-
-/* APP 截图缩小 — 竖屏手机图两列居中 */
-.design-gallery-scroll .image-gallery.grid-2 {
-  grid-template-columns: 1fr 1fr;
-  max-width: 680px;
-  gap: 1.2rem;
-}
-
-.design-gallery-scroll .gallery-item img {
-  width: 100%;
-  display: block;
-}
-</style>
-</head>
-<body>
-
-<!-- Navigation -->
-<nav class="back-nav">
-  <a href="../index.html" class="back-link" title="返回主页面">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-    返回主页
-  </a>
-  <div class="project-switcher">
-    <span class="project-switcher-label">项目</span>
-    <a href="project-pawfly.html" class="active">PawFly</a>
-    <a href="project-monopoly.html">大富翁</a>
-    <a href="project-ticket.html">工单</a>
-    <a href="project-portfolio.html">餐厅</a>
-  </div>
-  <a href="../index.html" class="back-nav-logo">JTT<span>.</span>Garden</a>
-</nav>
-
-<!-- Project Hero -->
-<header class="project-hero">
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#1c1c1b"><meta name="description" content="姜亭汀的个人作品与数字花园。计算机背景、产品思维与 AI 应用探索。"><title>PawFly — 姜亭汀 Tingting Jiang</title><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/fonts/fonts.css"><link rel="stylesheet" href="../assets/style.css?v=lang-16"><script defer src="../assets/site.js?v=lang-16"></script><link rel="stylesheet" href="../assets/original-project.css?v=type-9"><script defer src="../assets/i18n.js?v=lang-16"></script></head><body class="project-page"><a class="skip-link" href="#main">跳到正文</a><header class="site-header "><a class="wordmark" href="../index.html?v=lang-16" aria-label="姜亭汀，返回首页">tingting jiang</a><nav aria-label="主导航"><a data-nav="gallery" href="../index.html?v=lang-16#gallery">作品<span>WORK</span></a><a data-nav="about" href="../about.html?v=lang-16#about">关于<span>ABOUT</span></a><a data-nav="experience" href="../about.html?v=lang-16#experience">经历<span>EXPERIENCE</span></a><a data-nav="skills" href="../about.html?v=lang-16#skills">技能<span>SKILLS</span></a></nav><a class="nav-contact" href="../about.html?v=lang-16#contact">联系我 <span>↗</span></a><button class="menu-button" aria-label="打开菜单" aria-expanded="false">☰</button></header><main id="main" class="original-project"><p class="source-language-note" data-english-only hidden>此处图片和链接文档保留原始语言。</p><header class="original-hero">
   <div class="project-hero-label reveal">PROJECT 01</div>
   <h1 class="reveal">PawFly</h1>
   <p class="project-hero-en reveal">Pet Air Travel Route Search APP</p>
@@ -528,10 +15,7 @@ body {
   <div class="detail-tech-tags reveal">
     <span class="detail-tech-tag">React Native</span><span class="detail-tech-tag">Expo</span><span class="detail-tech-tag">Claude Code</span><span class="detail-tech-tag">PRD</span><span class="detail-tech-tag">产品设计</span>
   </div>
-</header>
-
-<!-- Content Area -->
-<main class="project-content">
+</header><div class="original-content">
 
   <!-- Section 1: 项目概述 -->
   <div class="content-section reveal">
@@ -678,11 +162,11 @@ body {
       <!-- 搜索流程 -->
       <div class="image-gallery grid-2">
         <div class="gallery-item">
-          <img src="../assets/images/search.png" alt="航线搜索">
+          <button class="original-image" data-lightbox="../assets/images/search.png" data-caption="航线搜索" aria-label="放大查看：航线搜索"><img src="../assets/images/search.png" alt="航线搜索"></button>
           <div class="gallery-item-caption">航线搜索 / Flight Search — 出发地、目的地与宠物参数</div>
         </div>
         <div class="gallery-item">
-          <img src="../assets/images/search2.png" alt="搜索结果">
+          <button class="original-image" data-lightbox="../assets/images/search2.png" data-caption="搜索结果" aria-label="放大查看：搜索结果"><img src="../assets/images/search2.png" alt="搜索结果"></button>
           <div class="gallery-item-caption">搜索结果 / Search Results — 航线列表与过滤</div>
         </div>
       </div>
@@ -690,11 +174,11 @@ body {
       <!-- 航班详情 -->
       <div class="image-gallery grid-2" style="margin-top:1.5rem;">
         <div class="gallery-item">
-          <img src="../assets/images/flights.png" alt="航班信息">
+          <button class="original-image" data-lightbox="../assets/images/flights.png" data-caption="航班信息" aria-label="放大查看：航班信息"><img src="../assets/images/flights.png" alt="航班信息"></button>
           <div class="gallery-item-caption">航班详情 / Flight Details — 航线与宠物政策</div>
         </div>
         <div class="gallery-item">
-          <img src="../assets/images/bookOK.png" alt="预订确认">
+          <button class="original-image" data-lightbox="../assets/images/bookOK.png" data-caption="预订确认" aria-label="放大查看：预订确认"><img src="../assets/images/bookOK.png" alt="预订确认"></button>
           <div class="gallery-item-caption">预订确认 / Booking Confirmed — 操作反馈</div>
         </div>
       </div>
@@ -702,11 +186,11 @@ body {
       <!-- 探索模块 -->
       <div class="image-gallery grid-2" style="margin-top:1.5rem;">
         <div class="gallery-item">
-          <img src="../assets/images/explore.png" alt="探索页面">
+          <button class="original-image" data-lightbox="../assets/images/explore.png" data-caption="探索页面" aria-label="放大查看：探索页面"><img src="../assets/images/explore.png" alt="探索页面"></button>
           <div class="gallery-item-caption">探索 / Explore — 热门目的地与推荐</div>
         </div>
         <div class="gallery-item">
-          <img src="../assets/images/explore2.png" alt="探索详情">
+          <button class="original-image" data-lightbox="../assets/images/explore2.png" data-caption="探索详情" aria-label="放大查看：探索详情"><img src="../assets/images/explore2.png" alt="探索详情"></button>
           <div class="gallery-item-caption">探索详情 / Explore Detail — 目的地宠物友好信息</div>
         </div>
       </div>
@@ -714,22 +198,22 @@ body {
       <!-- 指令与政策 -->
       <div class="image-gallery grid-2" style="margin-top:1.5rem;">
         <div class="gallery-item">
-          <img src="../assets/images/command.png" alt="入境要求">
+          <button class="original-image" data-lightbox="../assets/images/command.png" data-caption="入境要求" aria-label="放大查看：入境要求"><img src="../assets/images/command.png" alt="入境要求"></button>
           <div class="gallery-item-caption">入境要求 / Entry Requirements — 国家宠物政策</div>
         </div>
         <div class="gallery-item">
-          <img src="../assets/images/command2.png" alt="文件清单">
+          <button class="original-image" data-lightbox="../assets/images/command2.png" data-caption="文件清单" aria-label="放大查看：文件清单"><img src="../assets/images/command2.png" alt="文件清单"></button>
           <div class="gallery-item-caption">文件清单 / Documents — 健康证明与疫苗记录</div>
         </div>
       </div>
 
       <div class="image-gallery grid-2" style="margin-top:1.5rem;">
         <div class="gallery-item">
-          <img src="../assets/images/command3.png" alt="航司政策">
+          <button class="original-image" data-lightbox="../assets/images/command3.png" data-caption="航司政策" aria-label="放大查看：航司政策"><img src="../assets/images/command3.png" alt="航司政策"></button>
           <div class="gallery-item-caption">航司政策 / Airline Policy — 运输规则与费用</div>
         </div>
         <div class="gallery-item">
-          <img src="../assets/images/command4.png" alt="政策详情">
+          <button class="original-image" data-lightbox="../assets/images/command4.png" data-caption="政策详情" aria-label="放大查看：政策详情"><img src="../assets/images/command4.png" alt="政策详情"></button>
           <div class="gallery-item-caption">政策详情 / Policy Detail — 品种限制与箱体要求</div>
         </div>
       </div>
@@ -737,11 +221,11 @@ body {
       <!-- 宠物档案 -->
       <div class="image-gallery grid-2" style="margin-top:1.5rem;">
         <div class="gallery-item">
-          <img src="../assets/images/paw.png" alt="宠物档案">
+          <button class="original-image" data-lightbox="../assets/images/paw.png" data-caption="宠物档案" aria-label="放大查看：宠物档案"><img src="../assets/images/paw.png" alt="宠物档案"></button>
           <div class="gallery-item-caption">宠物档案 / Pet Profile — 基本信息管理</div>
         </div>
         <div class="gallery-item">
-          <img src="../assets/images/paw2.png" alt="宠物详情">
+          <button class="original-image" data-lightbox="../assets/images/paw2.png" data-caption="宠物详情" aria-label="放大查看：宠物详情"><img src="../assets/images/paw2.png" alt="宠物详情"></button>
           <div class="gallery-item-caption">宠物详情 / Pet Detail — 健康记录与文件</div>
         </div>
       </div>
@@ -749,7 +233,7 @@ body {
       <!-- 账户与总览 -->
       <div class="image-gallery grid-2" style="margin-top:1.5rem;">
         <div class="gallery-item">
-          <img src="../assets/images/account.png" alt="个人账户">
+          <button class="original-image" data-lightbox="../assets/images/account.png" data-caption="个人账户" aria-label="放大查看：个人账户"><img src="../assets/images/account.png" alt="个人账户"></button>
           <div class="gallery-item-caption">账户 / Account — 用户设置与个人中心</div>
         </div>
       </div>
@@ -776,34 +260,4 @@ body {
     </div>
   </div>
 
-</main>
-
-<!-- Footer Navigation -->
-<footer class="project-footer">
-  <div class="footer-nav">
-    <a href="../index.html" class="back-link">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-      返回主页
-    </a>
-  </div>
-  <div class="footer-nav">
-    <a href="../index.html#projects">
-      查看所有项目
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-    </a>
-  </div>
-</footer>
-
-<script>
-// Scroll reveal
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-    }
-  });
-}, { threshold: 0.1 });
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-</script>
-</body>
-</html>
+</div></main><footer class="site-footer"><a href="../index.html?v=lang-16">Tingting’s garden</a><span>© 2026 姜亭汀 · 让技术生长，让想法成为体验。</span><a href="../about.html?v=lang-16#contact">保持联系 ↗</a></footer><div id="toast" role="status" aria-live="polite"></div><dialog id="lightbox" aria-label="项目图片大图"><button class="lightbox-close" aria-label="关闭大图">✕</button><button class="lightbox-prev" aria-label="上一张">←</button><figure><img alt="放大的项目图片"><figcaption></figcaption></figure><button class="lightbox-next" aria-label="下一张">→</button></dialog></body></html>

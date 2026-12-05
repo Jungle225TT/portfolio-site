@@ -1,87 +1,64 @@
-# 姜亭汀 — Digital Garden 个人主页
+# Tingting — A garden in progress
 
-## 项目简介
+本地可运行的个人网站新版。原 portfolio-site 保持不变；本目录可独立作为静态网站根目录部署，不需要 npm 或构建步骤。
 
-产品经理/技术项目管理 求职作品集网站，采用「数字花园」主题设计（自然 + 科技），深色森林配色。
+## 本地预览
 
-## 项目结构
+在项目工作区运行：
 
-```
-portfolio-site/
-├── index.html                     # 主页（首页）
-├── README.md                      # 项目说明
-├── assets/
-│   └── images/
-│       ├── avatar.png             # 个人照片
-│       └── sign-in.png            # 智能工单项目封面图
-└── pages/
-    ├── project-pawfly.html        # PawFly 项目详情页
-    ├── project-monopoly.html      # 大富翁游戏项目详情页
-    ├── project-ticket.html        # 智能工单管理平台详情页
-    └── project-portfolio.html     # 多语言作品集网站详情页
+```sh
+python3 -m http.server 4173 --bind 127.0.0.1 --directory portfolio-next
 ```
 
-## 主页功能模块
+打开 http://127.0.0.1:4173/ 。需通过 HTTP 访问，双击 HTML 的 file:// 方式无法正常加载模块与作品数据。
 
-1. **Hero 开屏** — 粒子动画背景 + 鼠标追踪光晕
-2. **关于我** — 个人照片（有机形状动画）+ 简介 + 标签 + 统计数据
-3. **项目作品集** — 4 个项目卡片，点击可跳转到独立详情页
-4. **技能树** — 6 个分类卡片展示技术栈
-5. **AI 数字分身** — 接入 Claude API 的聊天机器人（需配置 API）
-6. **联系方式** — 邮箱、电话、位置信息
+## 页面与交互
 
-## 项目详情页
+- index.html：首页字母花园；#gallery 沉浸式弧形画廊；#list 四个项目列表。
+- about.html：个人介绍、照片、语言、教育与简历 PDF。
+- experience.html：创新金融研究院、CORPRO 两段实习。
+- skills.html：产品、开发、设计、AI 工具、协作与在学技能。
+- contact.html：邮件、电话、复制邮箱、简历与本地资料问答。
+- pages/：四个项目详情，沿用原项目路径；案例正文、真实截图大图、附件、下一项目。
+- 画廊：滚动/拖拽漫游，箭头逐步移动，点击聚焦，再次点击或按钮进入详情；Esc、空白处或返回按钮退出聚焦。方向键与 Enter 也可操作。
+- 四个项目油画在场景中各出现一次。所有其它展位仅使用问号母版的不同配色，不链接虚构项目。
+- 首页：程序化 Canvas 字母与花茎生长、花瓣展开、光标轻微倾斜、点击蝴蝶、重新生长。不会抢占键盘或自动弹出手机输入法。
+- 支持系统减少动态效果；隐藏页面暂停绘制；WebGL 不可用时给出列表入口；无 JavaScript 时仍能通过链接阅读案例与个人资料。
 
-每个项目详情页包含以下板块（可自定义编辑）：
+## 内容来源与编辑
 
-- **项目概述** — 背景与目标描述 + 截图占位
-- **核心功能** — 4 个功能亮点卡片
-- **设计展示** — 2×2 图片网格（可上传设计稿）
-- **项目成果** — 总结与收获
+以 backups/2026-12-04/网站需求文档.md、简历更新版数据及已确认的五张油画为基线。assets/content.json 为作品列表/画廊的数据；详情与资料为静态 HTML。修改项目时同步两处；问答内容位于 assets/site.js，需同步更新。
 
-## 如何使用
+- PawFly：2026.03—2026.06，原型开发成果；未宣称正式上线。
+- 工单：UX 设计案例；未宣称生产上线或实测业务提升。
+- 团队技术架构与个人贡献在游戏案例内分开表达。
+- 研究生年份沿用原网站 2026—2028；简历未单列此时间。导师信息只保留姓名，不推断现任职务。
+- 资料问答为明确标注的本地匹配版本，不调用模型 API、不收集输入、不冒充联网 AI。真实模型接入需服务端代理与服务配置。
+- 未启用原站访客留资、Google Sheet 统计等远端写入。
 
-### 本地预览
+## 资源与依赖
 
-直接用浏览器打开 `index.html` 即可预览。
+所有运行资源均在本目录：five approved paintings、项目原截图、项目 PDF、简历、本地字体、three.js 0.160.0。字体为 Google Fonts 的 Playfair Display、DM Mono、Newsreader、Oswald；three.js 使用 MIT 许可。浏览器运行不请求外部 CDN，餐厅外链、邮件和电话仅在用户点击时打开。
 
-> 注意：AI 聊天功能需要网络环境才能调用 Claude API。
+本地图片、PDF 与简历包含公开展示所需个人资料。output/ 是本地 QA 截图与报告，发布时可以排除；scripts/check-site.py 用于引用和内容一致性检查。
 
-### 编辑内容
+## 验证
 
-1. 用 VS Code / Cursor 打开整个 `portfolio-site` 文件夹
-2. 编辑 `pages/` 下的各项目详情页，替换占位文字和图片
-3. 添加新的项目封面图到 `assets/images/` 目录
-
-### 添加项目封面图
-
-在各项目卡片中替换封面图：
-
-1. 将图片放入 `assets/images/`
-2. 在 `index.html` 中找到对应的 `project-preview` 区块
-3. 替换占位内容为 `<img class="project-cover" src="assets/images/你的图片.png" alt="描述">`
-
-### 部署到阿里云
-
-将整个 `portfolio-site` 文件夹上传到服务器的 Web 根目录即可。
-
-## 技术栈
-
-- HTML5 / CSS3 / JavaScript（纯前端，无框架依赖）
-- Google Fonts（Playfair Display + DM Sans + JetBrains Mono + Noto Serif SC）
-- Claude API（AI 聊天功能）
-- CSS 动画（粒子背景、滚动渐现、有机形状变形）
-
-## 自定义配色
-
-所有颜色通过 CSS 变量管理，在 `index.html` 的 `:root` 中统一修改：
-
-```css
-:root {
-  --green-deep: #1a3a2a;
-  --green-light: #52b788;
-  --blue-dark: #1b2d4f;
-  --bg-primary: #0a1a12;
-  /* ... 更多变量 */
-}
+```sh
+python3 portfolio-next/scripts/check-site.py
+node --check portfolio-next/assets/site.js
+node --check portfolio-next/assets/garden.js
+node --check portfolio-next/assets/gallery.js
+node --check portfolio-next/assets/room.js
 ```
+
+浏览器验证见 output/验收记录.md。尚未部署到 jiangtingting.xin；本次交付供本地预览与设计评审。
+
+## 中英文版本（lang-16）
+
+- 页眉浅色停驻蝴蝶旁的「中 / EN」为全站语言开关，支持键盘操作。英文文案随站点本地加载，不调用第三方翻译服务。
+- 覆盖首页、画廊与列表、关于/经历/技能/联系、四个完整项目、图片图注与无障碍标签、菜单/通知/资料问答。截图和 PDF 保持原始资源及语言，英文案例顶部有说明。
+- `assets/i18n.js` 负责语言记忆、DOM 文案切换、动态内容翻译、阅读位置及 URL 参数；`assets/locales/en.json` 保存英文译文，键为中文原文。修改中文内容时，需要同步更新对应译文。
+- 默认中文；`?lang=en`、`?lang=zh` 可指定语言，选择会保存在本机 localStorage。链接带版本参数并保留语言；切换不重置画廊镜头。
+- `scripts/i18n-source-catalog.json` 保存本次提取的779条中文来源；英文词典另补充动态提示和标点。源站正文不做永久覆盖，中英切换可还原原始文本。
+- 技术和项目介绍采用准确、克制的英文，保留目标/计划/进行中/已完成的原文区分；下载目标和团队规模等事实沿用原文，不新增业务结果。
