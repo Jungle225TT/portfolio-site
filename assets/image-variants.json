@@ -1,0 +1,1477 @@
+{
+  "assets/art/01-pawfly.png": {
+    "original": "assets/art/01-pawfly.png",
+    "original_width": 1086,
+    "original_height": 1448,
+    "original_bytes": 3330918,
+    "original_sha256": "449a53bf6febc6e69afd8fa1aee793fded4f353796f17fa7074544042caa95d5",
+    "full": {
+      "src": "assets/art-opt/01-pawfly-full.webp",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2448936,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/art-opt/01-pawfly-thumb.webp",
+      "width": 800,
+      "height": 1067,
+      "bytes": 202896,
+      "lossless": false,
+      "icc_bytes": 0
+    }
+  },
+  "assets/art/02-vacashon.png": {
+    "original": "assets/art/02-vacashon.png",
+    "original_width": 1086,
+    "original_height": 1448,
+    "original_bytes": 2975034,
+    "original_sha256": "5bac1ac90320622cff38e8b10addb3ffd794e584d8f627e82f1e447cbad158eb",
+    "full": {
+      "src": "assets/art-opt/02-vacashon-full.webp",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2230098,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/art-opt/02-vacashon-thumb.webp",
+      "width": 800,
+      "height": 1067,
+      "bytes": 167376,
+      "lossless": false,
+      "icc_bytes": 0
+    }
+  },
+  "assets/art/03-ticket.png": {
+    "original": "assets/art/03-ticket.png",
+    "original_width": 1086,
+    "original_height": 1448,
+    "original_bytes": 3019260,
+    "original_sha256": "44eaefb3be23641d51b5da61fa3984ece8798b5c70ea2748413dc189c2e499fa",
+    "full": {
+      "src": "assets/art-opt/03-ticket-full.webp",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2249272,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/art-opt/03-ticket-thumb.webp",
+      "width": 800,
+      "height": 1067,
+      "bytes": 149888,
+      "lossless": false,
+      "icc_bytes": 0
+    }
+  },
+  "assets/art/04-jardin-dasie.png": {
+    "original": "assets/art/04-jardin-dasie.png",
+    "original_width": 1086,
+    "original_height": 1448,
+    "original_bytes": 3402459,
+    "original_sha256": "fe7cc3bf23e6bac623d591981c1003ea149fe07d05aec76bd7dd8e1100542752",
+    "full": {
+      "src": "assets/art-opt/04-jardin-dasie-full.webp",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2483716,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/art-opt/04-jardin-dasie-thumb.webp",
+      "width": 800,
+      "height": 1067,
+      "bytes": 230300,
+      "lossless": false,
+      "icc_bytes": 0
+    }
+  },
+  "assets/art/05-question-master.png": {
+    "original": "assets/art/05-question-master.png",
+    "original_width": 1086,
+    "original_height": 1448,
+    "original_bytes": 2494152,
+    "original_sha256": "7d7f686afb5d3c3cbf504876d85a7a82d0341dc1e5f73415b6d22438349c71b5",
+    "full": {
+      "src": "assets/art-opt/05-question-master-full.webp",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 1819380,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/art-opt/05-question-master-thumb.webp",
+      "width": 800,
+      "height": 1067,
+      "bytes": 87322,
+      "lossless": false,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/AIDE.png": {
+    "original": "assets/images/AIDE.png",
+    "original_width": 760,
+    "original_height": 372,
+    "original_bytes": 36207,
+    "original_sha256": "365c1a371acab801e4b95055aed6b3d8d7d71c0d63ed762c8688e3bf4fa731c4",
+    "full": {
+      "src": "assets/images-opt/AIDE-full.webp",
+      "width": 760,
+      "height": 372,
+      "bytes": 16794,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/AIDE-thumb.webp",
+      "width": 760,
+      "height": 372,
+      "bytes": 16794,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Action Text.png": {
+    "original": "assets/images/Action Text.png",
+    "original_width": 1154,
+    "original_height": 1305,
+    "original_bytes": 140418,
+    "original_sha256": "cf50a1356824d574cbb54909d2f4e0c12c82d97c93479814773dda39e12854c3",
+    "full": {
+      "src": "assets/images-opt/Action Text-full.webp",
+      "width": 1154,
+      "height": 1305,
+      "bytes": 40368,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Action Text-thumb.webp",
+      "width": 800,
+      "height": 905,
+      "bytes": 84064,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/Action Text-preview.webp",
+      "width": 1154,
+      "height": 1305,
+      "bytes": 40368,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Auction.png": {
+    "original": "assets/images/Auction.png",
+    "original_width": 932,
+    "original_height": 430,
+    "original_bytes": 467775,
+    "original_sha256": "5adcfe149b844c447b30ceb35af3476a794efc7aeb3fd546fe65b8ce968fd7b3",
+    "full": {
+      "src": "assets/images-opt/Auction-full.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 294500,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Auction-thumb.webp",
+      "width": 800,
+      "height": 369,
+      "bytes": 228016,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/Auction-preview.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 294500,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Calendar Week.png": {
+    "original": "assets/images/Calendar Week.png",
+    "original_width": 1440,
+    "original_height": 1024,
+    "original_bytes": 87853,
+    "original_sha256": "528dfcd61607631951fc02652487185bfb541bc8af816afde4cddd2bd1f5b68c",
+    "full": {
+      "src": "assets/images-opt/Calendar Week-full.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 31740,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Calendar Week-thumb.webp",
+      "width": 800,
+      "height": 569,
+      "bytes": 37008,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/Calendar Week-preview.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 31740,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Create Account.png": {
+    "original": "assets/images/Create Account.png",
+    "original_width": 760,
+    "original_height": 372,
+    "original_bytes": 28176,
+    "original_sha256": "a2561b07319f150bd0fa24286b993b8b5df4b1a7f433695f797bba012ca33301",
+    "full": {
+      "src": "assets/images-opt/Create Account-full.webp",
+      "width": 760,
+      "height": 372,
+      "bytes": 10468,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Create Account-thumb.webp",
+      "width": 760,
+      "height": 372,
+      "bytes": 10468,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Create User.png": {
+    "original": "assets/images/Create User.png",
+    "original_width": 1440,
+    "original_height": 1024,
+    "original_bytes": 81355,
+    "original_sha256": "2287edf2e04bae473da7cb6b8bf49ce24c91f3dcb76a492bcc54e4f71e8ea396",
+    "full": {
+      "src": "assets/images-opt/Create User-full.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 39262,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Create User-thumb.webp",
+      "width": 800,
+      "height": 569,
+      "bytes": 24726,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/Create User-preview.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 39262,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/FIND LOBBY.png": {
+    "original": "assets/images/FIND LOBBY.png",
+    "original_width": 932,
+    "original_height": 430,
+    "original_bytes": 261616,
+    "original_sha256": "7952eba58fb4cbbee77989cc10d3ebaf98b165239f8edf831eada37bcc6e2f46",
+    "full": {
+      "src": "assets/images-opt/FIND LOBBY-full.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 168348,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/FIND LOBBY-thumb.webp",
+      "width": 800,
+      "height": 369,
+      "bytes": 150700,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/FIND LOBBY-preview.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 168348,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/HOME.png": {
+    "original": "assets/images/HOME.png",
+    "original_width": 932,
+    "original_height": 430,
+    "original_bytes": 486235,
+    "original_sha256": "d961d11d6bfc9ac771834b73bd672f6656de3ec7082f464ee23229bbbc456178",
+    "full": {
+      "src": "assets/images-opt/HOME-full.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 303396,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/HOME-thumb.webp",
+      "width": 800,
+      "height": 369,
+      "bytes": 253172,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/HOME-preview.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 303396,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Inbox message response.png": {
+    "original": "assets/images/Inbox message response.png",
+    "original_width": 1440,
+    "original_height": 1024,
+    "original_bytes": 153195,
+    "original_sha256": "d7082367a6f681c1946a2528158a9c066257918cb7ff9e50de9e712460b67e80",
+    "full": {
+      "src": "assets/images-opt/Inbox message response-full.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 56334,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Inbox message response-thumb.webp",
+      "width": 800,
+      "height": 569,
+      "bytes": 57276,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/Inbox message response-preview.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 56334,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/PROPERTY-DESCRIPTION.png": {
+    "original": "assets/images/PROPERTY-DESCRIPTION.png",
+    "original_width": 2352,
+    "original_height": 1460,
+    "original_bytes": 1171116,
+    "original_sha256": "805da33219bb984faf44cd3f7610838f5d8f41e7975037238a23933124bc730a",
+    "full": {
+      "src": "assets/images-opt/PROPERTY-DESCRIPTION-full.webp",
+      "width": 2352,
+      "height": 1460,
+      "bytes": 1486054,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/PROPERTY-DESCRIPTION-thumb.webp",
+      "width": 800,
+      "height": 497,
+      "bytes": 352174,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/PROPERTY-DESCRIPTION-preview.webp",
+      "width": 1600,
+      "height": 993,
+      "bytes": 1394754,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/PayRent.png": {
+    "original": "assets/images/PayRent.png",
+    "original_width": 932,
+    "original_height": 430,
+    "original_bytes": 372194,
+    "original_sha256": "7d68bd335a93a0b9dffda2197a46be4d4a9b82b0f93996b7554c910f0b45e87e",
+    "full": {
+      "src": "assets/images-opt/PayRent-full.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 241668,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/PayRent-thumb.webp",
+      "width": 800,
+      "height": 369,
+      "bytes": 206436,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/PayRent-preview.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 241668,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/SETTINGS.png": {
+    "original": "assets/images/SETTINGS.png",
+    "original_width": 760,
+    "original_height": 372,
+    "original_bytes": 29958,
+    "original_sha256": "c2e38db3ed28327272f7a08e722300b5e13b2fc9cf1d7e02635ae55327d41119",
+    "full": {
+      "src": "assets/images-opt/SETTINGS-full.webp",
+      "width": 760,
+      "height": 372,
+      "bytes": 13944,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/SETTINGS-thumb.webp",
+      "width": 760,
+      "height": 372,
+      "bytes": 13944,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/SettingsGame.png": {
+    "original": "assets/images/SettingsGame.png",
+    "original_width": 932,
+    "original_height": 430,
+    "original_bytes": 73234,
+    "original_sha256": "34ab1c7e16059354383220ed50c19efbb81ab282b7401d8ca14d9004d7631693",
+    "full": {
+      "src": "assets/images-opt/SettingsGame-full.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 45106,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/SettingsGame-thumb.webp",
+      "width": 800,
+      "height": 369,
+      "bytes": 49024,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/SettingsGame-preview.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 45106,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/TOKEN Bottom.png": {
+    "original": "assets/images/TOKEN Bottom.png",
+    "original_width": 1234,
+    "original_height": 537,
+    "original_bytes": 440163,
+    "original_sha256": "a35691d6bdbc9f94264d55c50cc4194cbda08e1de7626e2bfe6ec0e08a075aef",
+    "full": {
+      "src": "assets/images-opt/TOKEN Bottom-full.webp",
+      "width": 1234,
+      "height": 537,
+      "bytes": 275504,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/TOKEN Bottom-thumb.webp",
+      "width": 800,
+      "height": 348,
+      "bytes": 154664,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/TOKEN Bottom-preview.webp",
+      "width": 1234,
+      "height": 537,
+      "bytes": 275504,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Ticket Management.png": {
+    "original": "assets/images/Ticket Management.png",
+    "original_width": 1440,
+    "original_height": 1024,
+    "original_bytes": 130798,
+    "original_sha256": "ca173815eba2c8d0ec3b6b9252be3fff95067a15909ff7d73b4e9dc5abe275f1",
+    "full": {
+      "src": "assets/images-opt/Ticket Management-full.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 35792,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Ticket Management-thumb.webp",
+      "width": 800,
+      "height": 569,
+      "bytes": 48414,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/Ticket Management-preview.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 35792,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/Track tickets Details(feedback).png": {
+    "original": "assets/images/Track tickets Details(feedback).png",
+    "original_width": 1440,
+    "original_height": 1024,
+    "original_bytes": 88051,
+    "original_sha256": "3ca62c2bd50571d66d5ade8e7e1a1a2cd0e26caa01852fa4b3f725ebb855cf17",
+    "full": {
+      "src": "assets/images-opt/Track tickets Details(feedback)-full.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 33090,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/Track tickets Details(feedback)-thumb.webp",
+      "width": 800,
+      "height": 569,
+      "bytes": 32624,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/Track tickets Details(feedback)-preview.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 33090,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/YourTURN.png": {
+    "original": "assets/images/YourTURN.png",
+    "original_width": 932,
+    "original_height": 430,
+    "original_bytes": 344118,
+    "original_sha256": "ac65cc09e077fba855c1695c2a776cf1a65eeac21ef4255b2b66758cc36100ff",
+    "full": {
+      "src": "assets/images-opt/YourTURN-full.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 226096,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/YourTURN-thumb.webp",
+      "width": 800,
+      "height": 369,
+      "bytes": 204104,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/YourTURN-preview.webp",
+      "width": 932,
+      "height": 430,
+      "bytes": 226096,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/account.png": {
+    "original": "assets/images/account.png",
+    "original_width": 792,
+    "original_height": 1626,
+    "original_bytes": 516309,
+    "original_sha256": "689a29df9aa79e663bb43b908eeae72fc29046e7fe65e87af1f29b33edeb53c5",
+    "full": {
+      "src": "assets/images-opt/account-full.webp",
+      "width": 792,
+      "height": 1626,
+      "bytes": 199754,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/account-thumb.webp",
+      "width": 792,
+      "height": 1626,
+      "bytes": 199754,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/avatar.png": {
+    "original": "assets/images/avatar.png",
+    "original_width": 4718592,
+    "original_height": 4292935756,
+    "original_bytes": 377806,
+    "original_sha256": "e1f7e3814dec43c089fc11b5217522f6f85cf631325b0228c8d90a9f95d87c12",
+    "full": {
+      "src": "assets/images-opt/avatar-full.webp",
+      "width": 4718592,
+      "height": 4292935756,
+      "bytes": 889160,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/avatar-thumb.webp",
+      "width": 320,
+      "height": 291133,
+      "bytes": 89636,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/avatar-preview.webp",
+      "width": 1600,
+      "height": 1455667,
+      "bytes": 1307404,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/bookOK.png": {
+    "original": "assets/images/bookOK.png",
+    "original_width": 794,
+    "original_height": 1624,
+    "original_bytes": 377692,
+    "original_sha256": "961ea287beb6578e39a99e3a3e4255962def0afab22e41cebc30e9fa3d6a88e4",
+    "full": {
+      "src": "assets/images-opt/bookOK-full.webp",
+      "width": 794,
+      "height": 1624,
+      "bytes": 164936,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/bookOK-thumb.webp",
+      "width": 794,
+      "height": 1624,
+      "bytes": 164936,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/command.png": {
+    "original": "assets/images/command.png",
+    "original_width": 800,
+    "original_height": 1624,
+    "original_bytes": 464344,
+    "original_sha256": "0550d1d08be51ee45863bb0fbe6d4922e59da37a99d93ad5b6482ad34a43fa9f",
+    "full": {
+      "src": "assets/images-opt/command-full.webp",
+      "width": 800,
+      "height": 1624,
+      "bytes": 196908,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/command-thumb.webp",
+      "width": 800,
+      "height": 1624,
+      "bytes": 196908,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/command2.png": {
+    "original": "assets/images/command2.png",
+    "original_width": 792,
+    "original_height": 1620,
+    "original_bytes": 290167,
+    "original_sha256": "50c85e8008f5b246b6e7f67a645e8f0a52bb68a3c408bcb4987d2544df4e92c5",
+    "full": {
+      "src": "assets/images-opt/command2-full.webp",
+      "width": 792,
+      "height": 1620,
+      "bytes": 118060,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/command2-thumb.webp",
+      "width": 792,
+      "height": 1620,
+      "bytes": 118060,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/command3.png": {
+    "original": "assets/images/command3.png",
+    "original_width": 792,
+    "original_height": 1624,
+    "original_bytes": 386987,
+    "original_sha256": "39a16aaf133d286048cc38e918de863f88d2a1291d30407b54a21cc58cd797b3",
+    "full": {
+      "src": "assets/images-opt/command3-full.webp",
+      "width": 792,
+      "height": 1624,
+      "bytes": 169248,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/command3-thumb.webp",
+      "width": 792,
+      "height": 1624,
+      "bytes": 169248,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/command4.png": {
+    "original": "assets/images/command4.png",
+    "original_width": 792,
+    "original_height": 1628,
+    "original_bytes": 312383,
+    "original_sha256": "887d224fe6b1cdd6a1ce57640218b1d88e73653e08da1bf2853c087cb6f7ed48",
+    "full": {
+      "src": "assets/images-opt/command4-full.webp",
+      "width": 792,
+      "height": 1628,
+      "bytes": 133786,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/command4-thumb.webp",
+      "width": 792,
+      "height": 1628,
+      "bytes": 133786,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/explore.png": {
+    "original": "assets/images/explore.png",
+    "original_width": 796,
+    "original_height": 1626,
+    "original_bytes": 937067,
+    "original_sha256": "066a9b33396c2e87aa0dae9c5f10e5bef4803050c55e5c1a2387aeb7c3c5b4dc",
+    "full": {
+      "src": "assets/images-opt/explore-full.webp",
+      "width": 796,
+      "height": 1626,
+      "bytes": 448830,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/explore-thumb.webp",
+      "width": 796,
+      "height": 1626,
+      "bytes": 448830,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/explore2.png": {
+    "original": "assets/images/explore2.png",
+    "original_width": 800,
+    "original_height": 1630,
+    "original_bytes": 494054,
+    "original_sha256": "dcceda96cb005502bb44d2a46a7fa9562d1ae48aee2742c800bd236569ba8e65",
+    "full": {
+      "src": "assets/images-opt/explore2-full.webp",
+      "width": 800,
+      "height": 1630,
+      "bytes": 235322,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/explore2-thumb.webp",
+      "width": 800,
+      "height": 1630,
+      "bytes": 235322,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/flights.png": {
+    "original": "assets/images/flights.png",
+    "original_width": 800,
+    "original_height": 1626,
+    "original_bytes": 311966,
+    "original_sha256": "15a12e78f2cf3a91a6720de9df799ae043bf336a81a5fcf6fc83e5ae9680046d",
+    "full": {
+      "src": "assets/images-opt/flights-full.webp",
+      "width": 800,
+      "height": 1626,
+      "bytes": 143614,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/flights-thumb.webp",
+      "width": 800,
+      "height": 1626,
+      "bytes": 143614,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/gantt-page-1.png": {
+    "original": "assets/images/gantt-page-1.png",
+    "original_width": 2664,
+    "original_height": 1084,
+    "original_bytes": 323981,
+    "original_sha256": "64fbe86026917ee811ef815ae6ecc57823fa365ca3821f87439502b0f569d632",
+    "full": {
+      "src": "assets/images-opt/gantt-page-1-full.webp",
+      "width": 2664,
+      "height": 1084,
+      "bytes": 71994,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/gantt-page-1-thumb.webp",
+      "width": 800,
+      "height": 326,
+      "bytes": 35660,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/gantt-page-1-preview.webp",
+      "width": 1600,
+      "height": 651,
+      "bytes": 85714,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/gantt-page-2.png": {
+    "original": "assets/images/gantt-page-2.png",
+    "original_width": 1800,
+    "original_height": 2558,
+    "original_bytes": 536180,
+    "original_sha256": "8305c39c1729caefd3c16f401d1275bd7325203b3da6fba8e6d9dbe8cfea50f8",
+    "full": {
+      "src": "assets/images-opt/gantt-page-2-full.webp",
+      "width": 1800,
+      "height": 2558,
+      "bytes": 132204,
+      "lossless": true,
+      "icc_bytes": 536
+    },
+    "thumb": {
+      "src": "assets/images-opt/gantt-page-2-thumb.webp",
+      "width": 800,
+      "height": 1137,
+      "bytes": 88272,
+      "lossless": true,
+      "icc_bytes": 536
+    },
+    "preview": {
+      "src": "assets/images-opt/gantt-page-2-preview.webp",
+      "width": 1600,
+      "height": 2274,
+      "bytes": 252304,
+      "lossless": true,
+      "icc_bytes": 536
+    }
+  },
+  "assets/images/home-approved.png": {
+    "original": "assets/images/home-approved.png",
+    "original_width": 1586,
+    "original_height": 992,
+    "original_bytes": 1483875,
+    "original_sha256": "099242611639f13ec72cbc24afda6ca8fe7a194415b38185f725bef4c48fc57f",
+    "full": {
+      "src": "assets/images-opt/home-approved-full.webp",
+      "width": 1586,
+      "height": 992,
+      "bytes": 920872,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/paw.png": {
+    "original": "assets/images/paw.png",
+    "original_width": 790,
+    "original_height": 1624,
+    "original_bytes": 378422,
+    "original_sha256": "e1cd4315877ef63860ac29663981fcd2c1b6bd06ab423b9e22abc4a84bbb9bf6",
+    "full": {
+      "src": "assets/images-opt/paw-full.webp",
+      "width": 790,
+      "height": 1624,
+      "bytes": 178786,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/paw-thumb.webp",
+      "width": 790,
+      "height": 1624,
+      "bytes": 178786,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/paw2.png": {
+    "original": "assets/images/paw2.png",
+    "original_width": 792,
+    "original_height": 1620,
+    "original_bytes": 297470,
+    "original_sha256": "a51f1253ac10f771355200aac54d5f04e553213d549890bb6a564fcddb74a1f9",
+    "full": {
+      "src": "assets/images-opt/paw2-full.webp",
+      "width": 792,
+      "height": 1620,
+      "bytes": 126648,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/paw2-thumb.webp",
+      "width": 792,
+      "height": 1620,
+      "bytes": 126648,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/reseaux-system.png": {
+    "original": "assets/images/reseaux-system.png",
+    "original_width": 1268,
+    "original_height": 722,
+    "original_bytes": 160011,
+    "original_sha256": "8fd2b508833641ad05ce1e8322b7b894a5658a76f047d5d0f4cbdf299d2627c4",
+    "full": {
+      "src": "assets/images-opt/reseaux-system-full.webp",
+      "width": 1268,
+      "height": 722,
+      "bytes": 67842,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/reseaux-system-thumb.webp",
+      "width": 800,
+      "height": 456,
+      "bytes": 33294,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/reseaux-system-preview.webp",
+      "width": 1268,
+      "height": 722,
+      "bytes": 67842,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/search.png": {
+    "original": "assets/images/search.png",
+    "original_width": 802,
+    "original_height": 1624,
+    "original_bytes": 305665,
+    "original_sha256": "e2eb29907c45a422bca6bee00c14b584110822ce11a751865c6043a835466542",
+    "full": {
+      "src": "assets/images-opt/search-full.webp",
+      "width": 802,
+      "height": 1624,
+      "bytes": 131962,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/search-thumb.webp",
+      "width": 800,
+      "height": 1620,
+      "bytes": 207184,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/search-preview.webp",
+      "width": 802,
+      "height": 1624,
+      "bytes": 131962,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/search2.png": {
+    "original": "assets/images/search2.png",
+    "original_width": 802,
+    "original_height": 1630,
+    "original_bytes": 294916,
+    "original_sha256": "084aeb6e52e02db10aa097e2e6e6bcbb9ecd571da5008a7b7ebaa2dc98470ca8",
+    "full": {
+      "src": "assets/images-opt/search2-full.webp",
+      "width": 802,
+      "height": 1630,
+      "bytes": 124474,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/search2-thumb.webp",
+      "width": 800,
+      "height": 1626,
+      "bytes": 195812,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/search2-preview.webp",
+      "width": 802,
+      "height": 1630,
+      "bytes": 124474,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/sign-in.png": {
+    "original": "assets/images/sign-in.png",
+    "original_width": 4718592,
+    "original_height": 4292935756,
+    "original_bytes": 130377,
+    "original_sha256": "f5f7186dfd63095e049cfdd7d6ffddabc82a36172ae1ebd5f9515310a6fb2368",
+    "full": {
+      "src": "assets/images-opt/sign-in-full.webp",
+      "width": 4718592,
+      "height": 4292935756,
+      "bytes": 259326,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/sign-in-thumb.webp",
+      "width": 800,
+      "height": 727833,
+      "bytes": 105028,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/sign-in-preview.webp",
+      "width": 1600,
+      "height": 1455667,
+      "bytes": 306684,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/system monitoring.png": {
+    "original": "assets/images/system monitoring.png",
+    "original_width": 1440,
+    "original_height": 1024,
+    "original_bytes": 160473,
+    "original_sha256": "674a73585ef174e39d70e8186fda4767b8e6319477460a6d57f1ca01dba8b662",
+    "full": {
+      "src": "assets/images-opt/system monitoring-full.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 92434,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "thumb": {
+      "src": "assets/images-opt/system monitoring-thumb.webp",
+      "width": 800,
+      "height": 569,
+      "bytes": 56642,
+      "lossless": true,
+      "icc_bytes": 0
+    },
+    "preview": {
+      "src": "assets/images-opt/system monitoring-preview.webp",
+      "width": 1440,
+      "height": 1024,
+      "bytes": 92434,
+      "lossless": true,
+      "icc_bytes": 0
+    }
+  },
+  "assets/images/trello1.png": {
+    "original": "assets/images/trello1.png",
+    "original_width": 2880,
+    "original_height": 1620,
+    "original_bytes": 879166,
+    "original_sha256": "bca9b3f222af2cc79e4d9d02019cb01c266806da6d2c24da5e6217f0710cce58",
+    "full": {
+      "src": "assets/images-opt/trello1-full.webp",
+      "width": 2880,
+      "height": 1620,
+      "bytes": 127270,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/trello1-thumb.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 97400,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/trello1-preview.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 233504,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/trello2.png": {
+    "original": "assets/images/trello2.png",
+    "original_width": 2880,
+    "original_height": 1620,
+    "original_bytes": 723346,
+    "original_sha256": "9515cb9a406aa09becf65e66168f53f744888f5f33badf08e8b0108e1cb5295c",
+    "full": {
+      "src": "assets/images-opt/trello2-full.webp",
+      "width": 2880,
+      "height": 1620,
+      "bytes": 112128,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/trello2-thumb.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 84422,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/trello2-preview.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 207264,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/组件1.png": {
+    "original": "assets/images/组件1.png",
+    "original_width": 1202,
+    "original_height": 1190,
+    "original_bytes": 482239,
+    "original_sha256": "b3798478de33dce3850a3383693e9f14354d97021d8d24fca93356cb73922d05",
+    "full": {
+      "src": "assets/images-opt/组件1-full.webp",
+      "width": 1202,
+      "height": 1190,
+      "bytes": 247568,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/组件1-thumb.webp",
+      "width": 800,
+      "height": 792,
+      "bytes": 169544,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/组件1-preview.webp",
+      "width": 1202,
+      "height": 1190,
+      "bytes": 247568,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/组件2.png": {
+    "original": "assets/images/组件2.png",
+    "original_width": 1786,
+    "original_height": 1270,
+    "original_bytes": 265393,
+    "original_sha256": "b6f1f3920e1d41440de8518368997d1ab3ce21757db759c3d6bb0a65c1283743",
+    "full": {
+      "src": "assets/images-opt/组件2-full.webp",
+      "width": 1786,
+      "height": 1270,
+      "bytes": 112338,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/组件2-thumb.webp",
+      "width": 800,
+      "height": 569,
+      "bytes": 48584,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/组件2-preview.webp",
+      "width": 1600,
+      "height": 1138,
+      "bytes": 123784,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/组件3.png": {
+    "original": "assets/images/组件3.png",
+    "original_width": 1616,
+    "original_height": 950,
+    "original_bytes": 382410,
+    "original_sha256": "b216200a2730878b89a9b66578d4890c06b32eb02f41b7367d5d5cf460db810e",
+    "full": {
+      "src": "assets/images-opt/组件3-full.webp",
+      "width": 1616,
+      "height": 950,
+      "bytes": 181794,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/组件3-thumb.webp",
+      "width": 800,
+      "height": 470,
+      "bytes": 95326,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/组件3-preview.webp",
+      "width": 1600,
+      "height": 941,
+      "bytes": 262408,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/餐厅1.png": {
+    "original": "assets/images/餐厅1.png",
+    "original_width": 2880,
+    "original_height": 1620,
+    "original_bytes": 5535623,
+    "original_sha256": "bfec25dfd446119860706fea7296628981bd461f36fcfce8a0b54ec7e8d00ebf",
+    "full": {
+      "src": "assets/images-opt/餐厅1-full.webp",
+      "width": 2880,
+      "height": 1620,
+      "bytes": 2777656,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/餐厅1-thumb.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 338954,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/餐厅1-preview.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 1084936,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/餐厅2.png": {
+    "original": "assets/images/餐厅2.png",
+    "original_width": 2880,
+    "original_height": 1622,
+    "original_bytes": 1772645,
+    "original_sha256": "67deee4d711c3c0f2803235fe1a2ba2b926e466288ae6f6a249710b92d4ed716",
+    "full": {
+      "src": "assets/images-opt/餐厅2-full.webp",
+      "width": 2880,
+      "height": 1622,
+      "bytes": 555156,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/餐厅2-thumb.webp",
+      "width": 800,
+      "height": 451,
+      "bytes": 118130,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/餐厅2-preview.webp",
+      "width": 1600,
+      "height": 901,
+      "bytes": 350332,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/餐厅3.png": {
+    "original": "assets/images/餐厅3.png",
+    "original_width": 2880,
+    "original_height": 1626,
+    "original_bytes": 1538531,
+    "original_sha256": "fb08de26f3f1c7049107ca6cc4ee1b6e4724efdb6e53a00d1d0b753833b541ed",
+    "full": {
+      "src": "assets/images-opt/餐厅3-full.webp",
+      "width": 2880,
+      "height": 1626,
+      "bytes": 473484,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/餐厅3-thumb.webp",
+      "width": 800,
+      "height": 452,
+      "bytes": 93224,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/餐厅3-preview.webp",
+      "width": 1600,
+      "height": 903,
+      "bytes": 284082,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/餐厅4.png": {
+    "original": "assets/images/餐厅4.png",
+    "original_width": 2880,
+    "original_height": 1622,
+    "original_bytes": 1651839,
+    "original_sha256": "7c7dfc7e81151b1673d095a0cfb8e7667074defe9402f3389c41e59d3e905ee7",
+    "full": {
+      "src": "assets/images-opt/餐厅4-full.webp",
+      "width": 2880,
+      "height": 1622,
+      "bytes": 575168,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/餐厅4-thumb.webp",
+      "width": 800,
+      "height": 451,
+      "bytes": 118110,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/餐厅4-preview.webp",
+      "width": 1600,
+      "height": 901,
+      "bytes": 368292,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/餐厅5.png": {
+    "original": "assets/images/餐厅5.png",
+    "original_width": 1556,
+    "original_height": 862,
+    "original_bytes": 1056127,
+    "original_sha256": "8de67ab9597e5701d21bb1051df68852169e115ee92c3afbf8d0ae247e671e7f",
+    "full": {
+      "src": "assets/images-opt/餐厅5-full.webp",
+      "width": 1556,
+      "height": 862,
+      "bytes": 499002,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/餐厅5-thumb.webp",
+      "width": 800,
+      "height": 443,
+      "bytes": 180388,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/餐厅5-preview.webp",
+      "width": 1556,
+      "height": 862,
+      "bytes": 499002,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  },
+  "assets/images/餐厅6.png": {
+    "original": "assets/images/餐厅6.png",
+    "original_width": 2880,
+    "original_height": 1620,
+    "original_bytes": 3103673,
+    "original_sha256": "be8c19fe45017b555461765d151e4e1e7e16d4568ccd5a98e9a6f55c20de7e00",
+    "full": {
+      "src": "assets/images-opt/餐厅6-full.webp",
+      "width": 2880,
+      "height": 1620,
+      "bytes": 1495288,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "thumb": {
+      "src": "assets/images-opt/餐厅6-thumb.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 195580,
+      "lossless": true,
+      "icc_bytes": 4064
+    },
+    "preview": {
+      "src": "assets/images-opt/餐厅6-preview.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 617708,
+      "lossless": true,
+      "icc_bytes": 4064
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "projects": [
+    {
+      "id": "project-pawfly",
+      "title": "PawFly",
+      "subtitle": "宠物航空运输航线搜索 APP",
+      "time": "2026.03 — 2026.06",
+      "art": "01-pawfly.png",
+      "artThumb": "assets/art-opt/01-pawfly-thumb.webp",
+      "artFull": "assets/art-opt/01-pawfly-full.webp",
+      "thumbWidth": 800,
+      "thumbHeight": 1067
+    },
+    {
+      "id": "project-monopoly",
+      "title": "Vacashon",
+      "subtitle": "环球旅行主题 · 多平台大富翁游戏",
+      "time": "2025.01 — 2025.05",
+      "art": "02-vacashon.png",
+      "artThumb": "assets/art-opt/02-vacashon-thumb.webp",
+      "artFull": "assets/art-opt/02-vacashon-full.webp",
+      "thumbWidth": 800,
+      "thumbHeight": 1067
+    },
+    {
+      "id": "project-ticket",
+      "title": "Ticket platform",
+      "subtitle": "智能工单管理平台 · B 端 UX 设计",
+      "time": "2025.01 — 2025.02",
+      "art": "03-ticket.png",
+      "artThumb": "assets/art-opt/03-ticket-thumb.webp",
+      "artFull": "assets/art-opt/03-ticket-full.webp",
+      "thumbWidth": 800,
+      "thumbHeight": 1067
+    },
+    {
+      "id": "project-portfolio",
+      "title": "Jardin d’Asie",
+      "subtitle": "法国中餐厅 · 数字化菜单与线上展示",
+      "time": "项目日期未记录",
+      "art": "04-jardin-dasie.png",
+      "artThumb": "assets/art-opt/04-jardin-dasie-thumb.webp",
+      "artFull": "assets/art-opt/04-jardin-dasie-full.webp",
+      "thumbWidth": 800,
+      "thumbHeight": 1067
+    }
+  ]
+}
