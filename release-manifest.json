@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-06-image-loading",
+  "release": "gallery-progressive-18",
   "files": {
     "assets/art/01-pawfly.png": "449a53bf6febc6e69afd8fa1aee793fded4f353796f17fa7074544042caa95d5",
     "assets/art/02-vacashon.png": "5bac1ac90320622cff38e8b10addb3ffd794e584d8f627e82f1e447cbad158eb",
@@ -34,7 +34,7 @@
     "assets/fonts/oswald-OFL.txt": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652",
     "assets/fonts/playfairdisplay-OFL.txt": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e",
     "assets/gallery-projects.json": "7c3b366f991b32c91083027f2d54389ac774ead1c0261b82747a18e950f853b1",
-    "assets/gallery.js": "80763786f0009fc734a21d98839bbeca6fcd89f64d710b8c8c0dff21b2ae16a3",
+    "assets/gallery.js": "ba742ae62873788728ddb9d84936f130eec83f01fb77139caa3cab84362b1233",
     "assets/garden.js": "193cc6134981aab3bad4b7180c05db4f7b655efcb6a93734dd7a2af144243341",
     "assets/i18n.js": "07a2cf15ae33dd3b5e5ad29ec759244554fcd4cc74a3910cd1484be1c3212f69",
     "assets/image-variants.json": "69cc34f0c73c75d5e7859dca554821aea3f7ffcae3da0f47a35ce578f97c8262",
@@ -221,7 +221,7 @@
     "assets/profile-garden.js": "8614c33099b13c4d39b7a07d46c2e35f8b38c0e6eb3b1aeb1d39193156f131ca",
     "assets/profile.css": "6bca98f70efd6c2d58549f4c4127b45ebc87e08c4b5aa847f6b49a11a4dc3f46",
     "assets/profile.js": "1c98ced67ca63d569b25875eb61d30fc414589434c2309caf5c667f87c695696",
-    "assets/room.js": "e24f64c9f04640db8d2c479744a74630b44557721a68d6395b93b660dc2e690e",
+    "assets/room.js": "484415eec9b033697d87f47624efc4bee6eee4cc1e833522053677c4166c1a07",
     "assets/site.js": "91222f171472780c18a05a0c6bd19a8cd83841d54ef3aeddc04e06c3837b0108",
     "assets/style.css": "197120457d3273a37c7689553edd27dc145780679d93f049471719e19d7aedd0",
     "assets/vendor/three-LICENSE.txt": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
@@ -238,7 +238,8 @@
     "about.html": "49c5fa1a4f2da9ca81fbaf216284df2a26dd382b24d80b54a5ae005184190edb",
     "contact.html": "ee93958eda87160a7f14e7b1f2c70f5c51f9f9623fa8ccd20d5198bfc2e80bf1",
     "experience.html": "7cafc7f49f7871749cc1dcb4d794c5418f5d20a008d5cf781bf4e7c2d5b513ec",
-    "index.html": "26a3e7fb54b000936469b824b2ff97415370e1bdc6cb2d67c7a8de5f2daf8b2a",
-    "skills.html": "0ea5e7caf586d3a18c0168814b11b792cd9b88c88c0602a7f3bc5dddaeab2627"
+    "index.html": "37f70b2efaa1c04726899272473160f75a20370626baf7bd3ed3ebb7a891cd71",
+    "skills.html": "0ea5e7caf586d3a18c0168814b11b792cd9b88c88c0602a7f3bc5dddaeab2627",
+    "assets/room-f95feef2162b609c.js": "f95feef2162b609c19c7978f9d1cef26d71bd8239868df1f1716a33b892c616b"
   }
 }
