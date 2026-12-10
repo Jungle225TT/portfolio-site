@@ -35,11 +35,23 @@ jobs:
           trap 'rm -f ~/.ssh/deploy_key' EXIT
           printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
-          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          python3 - <<'PYKEY'
+          import os
+          from pathlib import Path
+          tokens = os.environ['KNOWN_HOSTS'].split()
+          records = []
+          for i, token in enumerate(tokens[:-1]):
+              if token in ('ssh-ed25519', 'ssh-rsa', 'ecdsa-sha2-nistp256'):
+                  records.append('aliyun-deploy ' + token + ' ' + tokens[i + 1])
+          if not records:
+              raise SystemExit('ALIYUN_KNOWN_HOSTS must contain a server SSH public key')
+          Path.home().joinpath('.ssh/known_hosts').write_text('\n'.join(records) + '\n')
+          PYKEY
+          ssh-keygen -l -f ~/.ssh/known_hosts > /dev/null
           curl --fail --silent --show-error --location \
             -H "Authorization: Bearer $GH_TOKEN" \
             "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/scripts/deploy-aliyun.py?ref=$GITHUB_SHA" \
             -H 'Accept: application/vnd.github.raw+json' -o deploy.py
           ssh -i ~/.ssh/deploy_key -p "$DEPLOY_PORT" \
-            -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=20 \
+            -o HostKeyAlias=aliyun-deploy -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=20 \
             "$DEPLOY_USER@$DEPLOY_HOST" "python3 - '$GITHUB_SHA'" < deploy.py
