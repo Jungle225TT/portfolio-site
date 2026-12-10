@@ -1,0 +1,16 @@
+html{background:#1c1c1b}
+.home-stage{touch-action:pan-x}
+.flow-leaving #home{transition:transform .46s cubic-bezier(.4,0,.2,1),opacity .46s ease;pointer-events:none}
+.flow-to-about #home{transform:translateY(-14vh);opacity:0}
+.flow-to-gallery #home{transform:translateY(14vh);opacity:0}
+html.flow-to-gallery{background:#fff9ec;transition:background-color .46s ease}
+.flow-to-gallery body{background:transparent!important}
+.flow-arrived-gallery #gallery{animation:gallery-enter .65s cubic-bezier(.16,1,.3,1) both}
+.flow-arrived-about .profile-flow{animation:about-enter .7s cubic-bezier(.16,1,.3,1) both}
+@keyframes gallery-enter{from{opacity:0;transform:translateY(-8vh)}to{opacity:1;transform:translateY(0)}}
+@keyframes about-enter{from{opacity:0;transform:translateY(8vh)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.flow-leaving #home{transition:none}.flow-arrived-gallery #gallery,.flow-arrived-about .profile-flow{animation:none}}
+
+.flow-to-home .profile-flow{transition:transform .46s cubic-bezier(.4,0,.2,1),opacity .46s ease;transform:translateY(14vh);opacity:0;pointer-events:none}
+.flow-arrived-home #home{animation:gallery-enter .7s cubic-bezier(.16,1,.3,1) both}
+@media(prefers-reduced-motion:reduce){.flow-to-home .profile-flow{transition:none}.flow-arrived-home #home{animation:none}}
